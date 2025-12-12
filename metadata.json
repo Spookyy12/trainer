@@ -1,0 +1,5 @@
+{
+  "name": "MathDeriv Trainer",
+  "description": "A standalone, offline-capable React application for practicing math derivatives. Features include Training mode, timed Test mode, custom equation entry, and an editable database.",
+  "requestFramePermissions": []
+}
